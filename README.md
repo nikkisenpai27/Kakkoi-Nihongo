@@ -22,8 +22,7 @@
 
 ## 👥 Team
 
-- **Founder:** NAKUL
-- **Co-Founder:** NIKHIL
+- **Founder:** NIKHIL
 
 ## 📄 License
 
